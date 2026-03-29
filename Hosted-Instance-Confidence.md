@@ -58,7 +58,7 @@ When `FLUXER_HOSTED_REPORT_PATH` is set, the hosted path writes a JSON report wi
 You can turn that JSON report into markdown with:
 
 ```bash
-npm run report:contract -- ./artifacts/hosted-confidence-report.json ./artifacts/hosted-confidence-report.md
+npm run report:hosted -- ./artifacts/hosted-confidence-report.json ./artifacts/hosted-confidence-report.md
 ```
 
 ## Position In The Confidence Ladder
