@@ -21,6 +21,13 @@ Set:
 - `FLUXER_TOKEN`
 - `FLUXER_CONTRACT_CHANNEL_ID`
 
+The harness also auto-loads:
+
+- `.env.contract.local`
+- `.env.contract`
+- `.env.local`
+- `.env`
+
 Then run:
 
 ```bash
@@ -41,6 +48,12 @@ When `FLUXER_CONTRACT_REPORT_PATH` is set, the harness writes a JSON report that
 - probe content
 - confirmed message ID when the read-back succeeds
 - typed failure metadata when the run fails
+
+You can turn that JSON report into a markdown summary with:
+
+```bash
+npm run report:contract -- ./artifacts/live-contract-report.json ./artifacts/live-contract-report.md
+```
 
 ## Why It Exists
 
