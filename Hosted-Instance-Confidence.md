@@ -7,13 +7,14 @@ Use it when you are targeting the official hosted Fluxer platform and want a rea
 ## What It Checks
 
 - discovery succeeds
+- a hosted gateway session can be started from the discovery gateway URL
 - the current bot identity can be fetched
 - the target channel can be fetched
 - outbound typing succeeds
 - outbound message send succeeds
 - the same probe can be read back from recent channel history
 
-This is intentionally narrower than the live contract harness because it does not prove gateway bootstrap or bot-runtime command handling.
+This is intentionally narrower than the live contract harness because it does not prove the stronger bot-gateway bootstrap path or bot-runtime command handling.
 
 ## Run It
 
