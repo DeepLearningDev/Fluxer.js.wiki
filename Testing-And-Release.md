@@ -15,7 +15,7 @@ This gives the repo good local confidence, but it is still not the same thing as
 The local matrix now also includes focused negative-path coverage for the REST message lifecycle:
 
 - rate-limit metadata precedence
-- invalid response handling for list, fetch, edit, delete, and pinned-message flows
+- invalid response handling for identity reads, channel reads, lifecycle operations, and pinned-message flows
 - typed lifecycle diagnostics without widening the public API
 
 ## Release Gate
