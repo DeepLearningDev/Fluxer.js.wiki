@@ -21,6 +21,8 @@ Set:
 - `FLUXER_TOKEN`
 - `FLUXER_CONTRACT_CHANNEL_ID`
 
+`FLUXER_CONTRACT_CHANNEL_ID` should be the channel ID, not the display name.
+
 This path currently expects an instance that advertises both `gateway` and `gatewayBot`.
 
 The harness also auto-loads:

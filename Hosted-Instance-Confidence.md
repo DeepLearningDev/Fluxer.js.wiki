@@ -2,7 +2,7 @@
 
 This is the honest hosted-platform confidence path in Fluxer.JS.
 
-Use it when you are targeting the official hosted Fluxer platform and want a real read/write check without pretending `gatewayBot` support exists.
+Use it when you are targeting the official hosted Fluxer platform and want a real read/write check on an instance that does not advertise `gatewayBot`.
 
 ## What It Checks
 
@@ -28,6 +28,8 @@ Set:
 - `FLUXER_INSTANCE_URL=https://api.fluxer.app`
 - `FLUXER_TOKEN`
 - `FLUXER_CONTRACT_CHANNEL_ID`
+
+`FLUXER_CONTRACT_CHANNEL_ID` should be the channel ID, not the display name.
 
 Optional:
 

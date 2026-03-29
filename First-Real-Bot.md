@@ -21,7 +21,7 @@ Check these in order:
 
 Optional:
 
-- set `FLUXER_BOOTSTRAP_CHANNEL_ID` so the script sends one startup message after connect
+- set `FLUXER_BOOTSTRAP_CHANNEL_ID` to the target channel ID so the script sends one startup message after connect
 
 ## What The Repo Already Gives You
 
