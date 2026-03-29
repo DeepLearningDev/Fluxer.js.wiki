@@ -14,6 +14,7 @@ Current posture:
 - [Getting Started](Getting-Started)
 - [Core Concepts](Core-Concepts)
 - [Commands And Conversations](Commands-And-Conversations)
+- [Waits And Collectors](Waits-And-Collectors)
 - [Transport And Runtime](Transport-And-Runtime)
 - [First Real Bot](First-Real-Bot)
 - [Hosted Instance Confidence](Hosted-Instance-Confidence)

@@ -38,3 +38,11 @@ For simple conversational flows:
 
 These support request-response flows without forcing you into a separate orchestration model.
 
+## Abort And Timeout Behavior
+
+- `waitFor(...)` and `waitForMessage(...)` reject with typed errors on timeout or abort
+- `awaitReply(...)` passes `timeoutMs` and `signal` through while still defaulting to the invoking author and channel
+- message collectors resolve with a stop reason of `manual`, `limit`, `timeout`, `idle`, or `abort`
+
+For the focused guide, see [Waits And Collectors](Waits-And-Collectors).
+
