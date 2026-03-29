@@ -56,7 +56,8 @@ await client.connect();
 For the real repo workflows:
 
 - first live bot path: `npm run dev:platform`
-- stronger repeatable live check: `npm run dev:contract`
+- hosted platform confidence path: `npm run dev:hosted`
+- stronger self-hosted live contract path: `npm run dev:contract`
 
 ## Where To Go Next
 
@@ -64,5 +65,6 @@ For the real repo workflows:
 - [Commands And Conversations](Commands-And-Conversations)
 - [Transport And Runtime](Transport-And-Runtime)
 - [First Real Bot](First-Real-Bot)
+- [Hosted Instance Confidence](Hosted-Instance-Confidence)
 - [Live Contract Harness](Live-Contract-Harness)
 

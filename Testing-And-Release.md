@@ -35,7 +35,8 @@ That path currently includes:
 The repo also exposes opt-in real-instance checks:
 
 - `npm run dev:platform` for the first-live-bot path
-- `npm run dev:contract` for the stronger repeatable live contract harness
+- `npm run dev:hosted` for the official hosted-platform confidence path
+- `npm run dev:contract` for the stronger self-hosted live contract harness
 
 These are intentionally outside the default release gate because they depend on a live instance and real credentials.
 
@@ -52,5 +53,6 @@ Reference:
 
 - [Release Policy](https://github.com/DeepLearningDev/Fluxer.js/blob/main/docs/ReleasePolicy.md)
 - [First Real Bot](First-Real-Bot)
+- [Hosted Instance Confidence](Hosted-Instance-Confidence)
 - [Live Contract Harness](Live-Contract-Harness)
 

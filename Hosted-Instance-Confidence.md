@@ -1,0 +1,68 @@
+# Hosted Instance Confidence
+
+This is the honest hosted-platform confidence path in Fluxer.JS.
+
+Use it when you are targeting the official hosted Fluxer platform and want a real read/write check without pretending `gatewayBot` support exists.
+
+## What It Checks
+
+- discovery succeeds
+- the current bot identity can be fetched
+- the target channel can be fetched
+- outbound typing succeeds
+- outbound message send succeeds
+- the same probe can be read back from recent channel history
+
+This is intentionally narrower than the live contract harness because it does not prove gateway bootstrap or bot-runtime command handling.
+
+## Run It
+
+Set:
+
+- `FLUXER_INSTANCE_URL=https://api.fluxer.app`
+- `FLUXER_TOKEN`
+- `FLUXER_CONTRACT_CHANNEL_ID`
+
+Optional:
+
+- `FLUXER_HOSTED_LIST_LIMIT`
+- `FLUXER_HOSTED_TIMEOUT_MS`
+- `FLUXER_HOSTED_MESSAGE_PREFIX`
+- `FLUXER_HOSTED_REPORT_PATH`
+
+The hosted path also auto-loads:
+
+- `.env.contract.local`
+- `.env.contract`
+- `.env.local`
+- `.env`
+
+Then run:
+
+```bash
+npm run dev:hosted
+```
+
+## Report Artifact
+
+When `FLUXER_HOSTED_REPORT_PATH` is set, the hosted path writes a JSON report with:
+
+- step-by-step status
+- instance capability snapshot
+- current bot identity
+- probe content
+- confirmed message ID when the read-back succeeds
+- typed failure metadata when the run fails
+
+You can turn that JSON report into markdown with:
+
+```bash
+npm run report:contract -- ./artifacts/hosted-confidence-report.json ./artifacts/hosted-confidence-report.md
+```
+
+## Position In The Confidence Ladder
+
+1. mock bot path
+2. first real bot path
+3. hosted instance confidence
+4. self-hosted live contract harness

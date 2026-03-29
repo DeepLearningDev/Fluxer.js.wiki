@@ -1,6 +1,6 @@
 # Live Contract Harness
 
-This is the narrowest repeatable live-instance confidence layer in the repo.
+This is the stronger repeatable self-hosted or bot-gateway-capable live-instance confidence layer in the repo.
 
 ## What It Checks
 
@@ -21,6 +21,8 @@ Set:
 - `FLUXER_TOKEN`
 - `FLUXER_CONTRACT_CHANNEL_ID`
 
+This path currently expects an instance that advertises both `gateway` and `gatewayBot`.
+
 The harness also auto-loads:
 
 - `.env.contract.local`
@@ -33,6 +35,8 @@ Then run:
 ```bash
 npm run dev:contract
 ```
+
+If you are targeting the official hosted Fluxer platform, use [Hosted Instance Confidence](Hosted-Instance-Confidence) and `npm run dev:hosted` instead.
 
 Optional:
 
@@ -63,6 +67,7 @@ The default release gate proves mock and fake-instance paths. This harness is th
 
 1. mock bot path
 2. first real bot path
-3. live contract harness
+3. hosted instance confidence
+4. live contract harness
 
 That is a better progression than pretending the framework already has broad always-on live contract coverage.

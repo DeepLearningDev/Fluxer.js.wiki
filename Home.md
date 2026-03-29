@@ -16,6 +16,7 @@ Current posture:
 - [Commands And Conversations](Commands-And-Conversations)
 - [Transport And Runtime](Transport-And-Runtime)
 - [First Real Bot](First-Real-Bot)
+- [Hosted Instance Confidence](Hosted-Instance-Confidence)
 - [Live Contract Harness](Live-Contract-Harness)
 - [Messages And Payloads](Messages-And-Payloads)
 - [Testing And Release](Testing-And-Release)
