@@ -18,6 +18,8 @@ The local matrix now also includes focused negative-path coverage for the REST m
 - invalid response handling for identity reads, channel reads, invite and guild reads, lifecycle operations, and pinned-message flows
 - typed lifecycle diagnostics without widening the public API
 
+It now also includes warning-level debug diagnostics for malformed non-message gateway dispatches, so bad channel, delete, member, invite, presence, typing, user, and voice payloads are easier to spot in client-level debugging.
+
 ## Release Gate
 
 The single release gate is:
