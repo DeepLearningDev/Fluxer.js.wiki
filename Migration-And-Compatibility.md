@@ -15,7 +15,7 @@ That means:
 
 If you are coming from `discord.js`, start with:
 
-- [Migration From DiscordJS](https://github.com/DeepLearningDev/Fluxer.js/blob/main/docs/MigrationFromDiscordJS.md)
+- [Migration From DiscordJS](Migration-From-DiscordJS)
 
 ## What To Watch During Alpha
 

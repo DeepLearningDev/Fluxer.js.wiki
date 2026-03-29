@@ -25,5 +25,5 @@ Avoid deep imports into internal files. The package-root API is the intended con
 
 - [Commands And Conversations](Commands-And-Conversations)
 - [Transport And Runtime](Transport-And-Runtime)
-- [API Guarantees](https://github.com/DeepLearningDev/Fluxer.js/blob/main/docs/ApiGuarantees.md)
+- [API Guarantees](API-Guarantees)
 

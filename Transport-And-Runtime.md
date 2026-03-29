@@ -36,8 +36,8 @@ Key error families:
 
 Reference docs:
 
-- [Gateway Error Codes](https://github.com/DeepLearningDev/Fluxer.js/blob/main/docs/GatewayErrorCodes.md)
-- [REST Error Codes](https://github.com/DeepLearningDev/Fluxer.js/blob/main/docs/RestErrorCodes.md)
+- [Gateway Error Codes](Gateway-Error-Codes)
+- [REST Error Codes](REST-Error-Codes)
 - [First Real Bot](First-Real-Bot)
 - [Hosted Instance Confidence](Hosted-Instance-Confidence)
 - [Live Contract Harness](Live-Contract-Harness)

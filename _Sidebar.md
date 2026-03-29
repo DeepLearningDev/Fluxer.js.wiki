@@ -15,7 +15,12 @@
 
 ## Reference Docs
 
-- [Release Policy](https://github.com/DeepLearningDev/Fluxer.js/blob/main/docs/ReleasePolicy.md)
-- [API Guarantees](https://github.com/DeepLearningDev/Fluxer.js/blob/main/docs/ApiGuarantees.md)
-- [Gateway Error Codes](https://github.com/DeepLearningDev/Fluxer.js/blob/main/docs/GatewayErrorCodes.md)
-- [REST Error Codes](https://github.com/DeepLearningDev/Fluxer.js/blob/main/docs/RestErrorCodes.md)
+- [Release Policy](Release-Policy)
+- [API Guarantees](API-Guarantees)
+- [Gateway Error Codes](Gateway-Error-Codes)
+- [REST Error Codes](REST-Error-Codes)
+- [Gateway Event Contract](Gateway-Event-Contract)
+- [Payload Builders](Payload-Builders)
+- [Plugin Packaging](Plugin-Packaging)
+- [Migration From DiscordJS](Migration-From-DiscordJS)
+- [Real Instance Bootstrap](Real-Instance-Bootstrap)

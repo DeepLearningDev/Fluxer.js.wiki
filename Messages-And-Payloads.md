@@ -25,5 +25,5 @@ Use these when you want reusable payload shapes, serializer previews, or explici
 
 Reference:
 
-- [Payload Builders](https://github.com/DeepLearningDev/Fluxer.js/blob/main/docs/PayloadBuilders.md)
+- [Payload Builders](Payload-Builders)
 

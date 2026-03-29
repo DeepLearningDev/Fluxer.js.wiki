@@ -60,7 +60,7 @@ Fluxer.JS moves toward beta through narrow, reviewable slices:
 
 Reference:
 
-- [Release Policy](https://github.com/DeepLearningDev/Fluxer.js/blob/main/docs/ReleasePolicy.md)
+- [Release Policy](Release-Policy)
 - [First Real Bot](First-Real-Bot)
 - [Hosted Instance Confidence](Hosted-Instance-Confidence)
 - [Live Contract Harness](Live-Contract-Harness)
