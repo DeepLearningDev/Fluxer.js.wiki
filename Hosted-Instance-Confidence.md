@@ -8,6 +8,7 @@ Use it when you are targeting the official hosted Fluxer platform and want a rea
 
 - discovery succeeds
 - a hosted gateway session can be started from the discovery gateway URL
+- the hosted gateway session actually delivers the live probe back as an inbound dispatch
 - the current bot identity can be fetched
 - the same bot identity can be fetched again through `fetchUser(...)`
 - the target channel can be fetched
@@ -57,6 +58,7 @@ When `FLUXER_HOSTED_REPORT_PATH` is set, the hosted path writes a JSON report wi
 
 - step-by-step status
 - instance capability snapshot
+- inbound hosted gateway confirmation for the live probe
 - current bot identity plus direct `fetchUser(...)` confirmation
 - probe content
 - confirmed message ID when the read-back succeeds
