@@ -4,7 +4,7 @@ This is the shortest honest path from a working mock bot to a real Fluxer bot.
 
 ## Goal
 
-Prove these in order:
+Check these in order:
 
 1. the instance can be discovered
 2. the gateway/bootstrap path works

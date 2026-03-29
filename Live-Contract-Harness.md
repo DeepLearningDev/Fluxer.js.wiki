@@ -2,7 +2,7 @@
 
 This is the narrowest repeatable live-instance confidence layer in the repo.
 
-## What It Proves
+## What It Checks
 
 - discovery succeeds
 - gateway bootstrap succeeds
@@ -30,6 +30,17 @@ npm run dev:contract
 Optional:
 
 - `FLUXER_KEEP_ALIVE=1` keeps the bot connected after the probe so you can send `!ping`
+- `FLUXER_CONTRACT_REPORT_PATH` writes a JSON report artifact for the run
+
+## Report Artifact
+
+When `FLUXER_CONTRACT_REPORT_PATH` is set, the harness writes a JSON report that captures:
+
+- step-by-step status
+- current bot identity
+- probe content
+- confirmed message ID when the read-back succeeds
+- typed failure metadata when the run fails
 
 ## Why It Exists
 
