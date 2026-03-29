@@ -12,6 +12,7 @@ Use it when the official hosted Fluxer API is your target and the stronger bot-r
 - the current bot identity can be fetched
 - the same bot identity can be fetched again through `fetchUser(...)`
 - the target channel can be fetched
+- the hosted runner also queries the target channel's pinned-message surface through `listPinnedMessages(...)` and records that result in the report when the run reaches that step
 - outbound typing and outbound message send succeed
 - the sent probe shows up again through live channel reads
 - the confirmed probe can be fetched directly by message ID
@@ -30,6 +31,8 @@ export FLUXER_CONTRACT_CHANNEL_ID="<your-channel-id>"
 ```
 
 `FLUXER_CONTRACT_CHANNEL_ID` should be the channel ID, not the display name.
+
+Run this path under Node `20+`. The live gateway examples rely on the global `WebSocket` runtime that ships in newer Node releases.
 
 The hosted path also auto-loads these files automatically when present:
 
@@ -67,6 +70,7 @@ If the hosted path succeeds, it will:
 - fetch the current bot user
 - fetch that same bot again through `fetchUser(currentUser.id)`
 - fetch the contract channel
+- list pinned messages for that channel through `listPinnedMessages(...)`
 - send a typing indicator
 - send a unique probe message
 - verify that the same probe appears in recent channel history
@@ -81,6 +85,7 @@ If `FLUXER_HOSTED_REPORT_PATH` is set, the path also writes a JSON report with:
 - instance capability snapshot
 - inbound hosted gateway confirmation for the live probe
 - current bot identity plus a direct `fetchUser(...)` proof
+- pinned-message count, pagination signal, and newest pinned-message metadata when present
 - probe content, confirmed message ID, direct fetch confirmation, edited-message confirmation, delete confirmation, and deleted-history absence confirmation
 - typed failure metadata when the run fails
 
