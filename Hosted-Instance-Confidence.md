@@ -13,6 +13,7 @@ Use it when you are targeting the official hosted Fluxer platform and want a rea
 - outbound typing succeeds
 - outbound message send succeeds
 - the same probe can be read back from recent channel history
+- the confirmed probe can be fetched directly by message ID
 
 This is intentionally narrower than the live contract harness because it does not prove the stronger bot-gateway bootstrap path or bot-runtime command handling.
 
@@ -53,6 +54,7 @@ When `FLUXER_HOSTED_REPORT_PATH` is set, the hosted path writes a JSON report wi
 - current bot identity
 - probe content
 - confirmed message ID when the read-back succeeds
+- direct fetch confirmation for the same probe
 - typed failure metadata when the run fails
 
 You can turn that JSON report into markdown with:
