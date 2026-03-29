@@ -15,6 +15,8 @@ Current posture:
 - [Core Concepts](Core-Concepts)
 - [Commands And Conversations](Commands-And-Conversations)
 - [Transport And Runtime](Transport-And-Runtime)
+- [First Real Bot](First-Real-Bot)
+- [Live Contract Harness](Live-Contract-Harness)
 - [Messages And Payloads](Messages-And-Payloads)
 - [Testing And Release](Testing-And-Release)
 - [Migration And Compatibility](Migration-And-Compatibility)

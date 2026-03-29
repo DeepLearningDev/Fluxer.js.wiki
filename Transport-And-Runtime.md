@@ -12,6 +12,8 @@
 1. Start with `MockTransport`.
 2. Prove command behavior locally.
 3. Move to `createFluxerPlatformTransport(...)` when real instance connectivity matters.
+4. Use the first-live-bot path to verify a real `!ping`.
+5. Use the live contract harness when you want a repeatable read/write channel check on a real instance.
 
 ## Runtime Notes
 
@@ -35,4 +37,6 @@ Reference docs:
 
 - [Gateway Error Codes](https://github.com/DeepLearningDev/Fluxer.js/blob/main/docs/GatewayErrorCodes.md)
 - [REST Error Codes](https://github.com/DeepLearningDev/Fluxer.js/blob/main/docs/RestErrorCodes.md)
+- [First Real Bot](First-Real-Bot)
+- [Live Contract Harness](Live-Contract-Harness)
 

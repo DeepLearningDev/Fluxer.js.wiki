@@ -53,9 +53,16 @@ const client = new FluxerClient(transport);
 await client.connect();
 ```
 
+For the real repo workflows:
+
+- first live bot path: `npm run dev:platform`
+- stronger repeatable live check: `npm run dev:contract`
+
 ## Where To Go Next
 
 - [Core Concepts](Core-Concepts)
 - [Commands And Conversations](Commands-And-Conversations)
 - [Transport And Runtime](Transport-And-Runtime)
+- [First Real Bot](First-Real-Bot)
+- [Live Contract Harness](Live-Contract-Harness)
 

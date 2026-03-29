@@ -30,6 +30,15 @@ That path currently includes:
 - installed-package smoke test
 - pack dry run
 
+## Real Instance Confidence
+
+The repo also exposes opt-in real-instance checks:
+
+- `npm run dev:platform` for the first-live-bot path
+- `npm run dev:contract` for the stronger repeatable live contract harness
+
+These are intentionally outside the default release gate because they depend on a live instance and real credentials.
+
 ## Beta Direction
 
 Fluxer.JS moves toward beta through narrow, reviewable slices:
@@ -42,4 +51,6 @@ Fluxer.JS moves toward beta through narrow, reviewable slices:
 Reference:
 
 - [Release Policy](https://github.com/DeepLearningDev/Fluxer.js/blob/main/docs/ReleasePolicy.md)
+- [First Real Bot](First-Real-Bot)
+- [Live Contract Harness](Live-Contract-Harness)
 
