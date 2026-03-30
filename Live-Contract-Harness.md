@@ -68,10 +68,14 @@ If `FLUXER_KEEP_ALIVE=1`, the harness stays connected after the probe and tells 
 If `FLUXER_CONTRACT_REPORT_PATH` is set, the harness also writes a JSON report with:
 
 - run timestamps
+- runtime preflight metadata such as Node version and WebSocket availability
+- discovered instance metadata when discovery succeeds
 - step-by-step pass/fail status
 - current bot identity
 - probe content and confirmed message ID
 - typed failure metadata when the run fails
+
+That failure metadata is useful even when the lane is blocked. For example, a run against the official hosted API will now capture the discovered capability set and the missing `gatewayBot` requirement instead of leaving that distinction buried in terminal output.
 
 You can turn that JSON artifact into a markdown summary with:
 
